@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>しぃちゃんの監視社会</title>
+    <!-- Tailwind CSSを読み込みます -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fontsからフォントを読み込みます -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <!-- 手書き風フォント(Yusei Magic)と本文用のフォントを追加 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Yusei+Magic&display=swap" rel="stylesheet">
+    <style>
+        /* 見出し用のフォントを設定 */
+        .font-comic {
+            font-family: 'Yusei Magic', sans-serif;
+        }
+        /* 本文用のフォントを設定 */
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-rose-100 text-gray-800">
+
+    <!-- ヘッダー部分 -->
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-20">
+        <div class="container mx-auto px-6 py-4 flex items-center gap-3">
+             <!-- アイコンをより魚らしい形に変更しました -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-rose-500"><path d="M2 12s2-4 6-4 6 4 6 4-2 4-6 4-6-4-6-4Z"/><path d="M14 12l4-2v4l-4-2Z"/><circle cx="7" cy="12" r="1"/></svg>
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-800 font-comic">
+                しぃちゃんの監視社会
+            </h1>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ部分 -->
+    <main class="container mx-auto px-6 py-8 md:py-12">
+
+        <!-- プロフィールセクション -->
+        <section class="bg-white p-8 rounded-3xl shadow-lg mb-12 md:mb-16 ring-1 ring-rose-200">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="flex-shrink-0">
+                     <!-- ここに一番お気に入りの猫ちゃんの写真URLを入れてください -->
+                    <img src="cat-photo.jpg" alt="しぃちゃんのプロフィール写真" class="rounded-full w-48 h-48 object-cover shadow-lg border-4 border-white transform -rotate-3">
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-3 font-comic text-rose-800">
+                        しぃちゃん (Shi-chan)
+                    </h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        <!-- ここに猫ちゃんの紹介文を入れてください -->
+                        本名：しいたけ　2025年4月にお庭にやってきた元野良猫で2024年12月生まれ(推定)の女の子。ビビりだけど遊ぶの大好き。<br>
+飼い主がトイレに行けばトイレの前で待ち、こちらの動向をいつも気にしている。我々は常に監視されている。
+                    </p>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-2">
+                        <span class="bg-rose-200 text-rose-800 text-sm font-semibold px-3 py-1 rounded-full">#ハチワレ</span>
+                        <span class="bg-teal-100 text-teal-800 text-sm font-semibold px-3 py-1 rounded-full">#猫のいる暮らし</span>
+                        <span class="bg-amber-100 text-amber-800 text-sm font-semibold px-3 py-1 rounded-full">#ビビりっ子</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ストーリー（投稿）セクション -->
+        <section>
+            <div class="text-center mb-10">
+                <h2 class="inline-block text-3xl font-bold font-comic text-gray-800 relative pb-4">
+                    本日の監視きろく
+                    <!-- 波線を綺麗な形に変更しました -->
+                    <svg class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10"><path d="M0,5 Q25,0 50,5 T100,5" stroke="#f472b6" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+                </h2>
+            </div>
+            
+            <!-- 投稿のグリッド -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- ▼ 投稿カード1 ▼ -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform rotate-1 hover:rotate-0 hover:scale-105 transition-transform duration-300">
+                    <img src="shiitake.jpg" alt="投稿1の画像" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <p class="text-sm text-gray-500 mb-1">2025.08.15</p>
+                        <h3 class="font-bold text-xl mb-2 font-comic text-gray-900">まるでしいたけ</h3>
+                        <p class="text-gray-700 text-base">
+                            <!-- ここにストーリーを入れてください -->
+                            しぃちゃんの本名は「しいたけ」。<br>この丸まって寝ていたしぃちゃんの姿がどことなくしいたけに見えて…<br>こんなにまん丸なしいたけ姿が見れたのはこの1回だけ。
+                        </p>
+                    </div>
+                </div>
+                <!-- ▲ 投稿カード1 ▲ -->
+
+                <!-- ▼ 投稿カード2 ▼ -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform -rotate-2 hover:rotate-0 hover:scale-105 transition-transform duration-300">
+                     <img src="carton cat.jpg" alt="投稿2の画像" class="w-full h-48 object-cover">
+                     <div class="p-6">
+                        <p class="text-sm text-gray-500 mb-1">2025.08.12</p>
+                        <h3 class="font-bold text-xl mb-2 font-comic text-gray-900">気づくと入っちゃう</h3>
+                        <p class="text-gray-700 text-base">
+                            <!-- ここにストーリーを入れてください -->
+                            置いておくと入っちゃうよね。<br>
+抗えないよね。<br>
+この衝動は止められないんだから。
+                        </p>
+                    </div>
+                </div>
+                <!-- ▲ 投稿カード2 ▲ -->
+
+                <!-- ▼ 投稿カード3 ▼ -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform rotate-2 hover:rotate-0 hover:scale-105 transition-transform duration-300">
+                     <img src="IMG_6839-2.JPG" alt="投稿3の画像" class="w-full h-48 object-cover" style="object-position: top;">
+                     <div class="p-6">
+                        <p class="text-sm text-gray-500 mb-1">2025.08.10</p>
+                        <h3 class="font-bold text-xl mb-2 font-comic text-gray-900">毎日のルーティン</h3>
+                        <p class="text-gray-700 text-base">
+                            <!-- ここにストーリーを入れてください -->
+                            遊ぶの大好き。朝晩「遊んで！」の催促は欠かさない。<br>
+朝4時から甘噛みで催促されるのも主の定め。
+                        </p>
+                    </div>
+                </div>
+                <!-- ▲ 投稿カード3 ▲ -->
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター部分 -->
+    <footer class="mt-12 text-center py-8">
+        <p class="text-gray-500 font-comic">おしまい</p>
+    </footer>
+
+</body>
+</html>
